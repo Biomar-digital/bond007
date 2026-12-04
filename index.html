@@ -3,173 +3,130 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0b0708">
+  <meta name="theme-color" content="#121011">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="The 007 Awards — BioMar's James Bond casino night. Three awards. Three nominations.">
+  <meta name="description" content="The 007 Awards — BioMar Christmas Dinner. Three awards. Three nominations. You decide.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://*.supabase.co; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title>The 007 Awards</title>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500;1,6..96,700&family=Courier+Prime:wght@400;700&family=Jost:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,700;0,6..96,800;0,6..96,900;1,6..96,700;1,6..96,800;1,6..96,900&family=Courier+Prime:wght@700&family=Jost:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <!-- Shared artwork: the gun-barrel swirl -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="swirl" viewBox="-760 -760 1520 1520"><path d="M150.0 0.0 L164.7 14.0 L178.7 25.7 L192.1 37.6 L204.9 50.2 L217.2 63.4 L228.8 77.2 L239.8 91.7 L250.1 106.9 L259.8 122.6 L268.7 139.0 L276.9 155.9 L284.4 173.3 L291.1 191.2 L297.0 209.5 L302.2 228.3 L306.6 247.4 L310.2 266.9 L313.0 286.8 L315.0 306.9 L316.1 327.3 L316.4 347.8 L315.9 368.6 L314.6 389.6 L312.5 410.6 L309.5 431.8 L305.6 453.0 L301.0 474.3 L295.5 495.6 L289.2 516.9 L282.0 538.1 L274.1 559.2 L265.3 580.2 L255.7 601.1 L245.3 621.9 L234.1 642.4 L222.1 662.8 L209.3 682.9 L195.8 702.7 L181.5 722.3 L166.4 741.5 L-201.2 732.9 L-174.7 724.0 L-148.9 714.1 L-123.8 703.4 L-99.4 691.9 L-75.7 679.6 L-52.7 666.4 L-30.6 652.5 L-9.2 637.9 L11.2 622.6 L30.9 606.7 L49.6 590.2 L67.4 573.1 L84.2 555.4 L100.1 537.3 L115.0 518.6 L128.9 499.6 L141.8 480.3 L153.6 460.5 L164.4 440.6 L174.2 420.3 L182.8 399.9 L190.4 379.4 L196.9 358.8 L202.3 338.1 L206.6 317.4 L209.8 296.8 L211.9 276.4 L212.9 256.0 L212.8 235.9 L211.7 216.1 L209.4 196.6 L206.1 177.5 L201.8 158.8 L196.4 140.6 L190.0 122.8 L182.6 105.7 L174.3 89.1 L165.1 72.9 L155.1 57.0 L144.9 38.8Z M106.1 106.1 L106.5 126.3 L108.2 144.5 L109.2 162.4 L109.4 180.4 L108.8 198.4 L107.2 216.4 L104.7 234.4 L101.3 252.4 L97.0 270.4 L91.7 288.3 L85.6 306.0 L78.6 323.6 L70.7 341.0 L61.9 358.2 L52.3 375.1 L41.8 391.8 L30.6 408.1 L18.5 424.1 L5.7 439.7 L-7.9 454.9 L-22.2 469.7 L-37.2 484.1 L-53.0 497.9 L-69.4 511.3 L-86.5 524.2 L-104.2 536.5 L-122.6 548.2 L-141.5 559.4 L-161.0 569.9 L-181.0 579.9 L-201.6 589.2 L-222.7 597.9 L-244.3 605.9 L-266.3 613.2 L-288.7 619.8 L-311.6 625.7 L-334.8 630.9 L-358.4 635.4 L-382.4 639.1 L-406.7 642.0 L-660.5 376.0 L-635.5 388.4 L-610.3 399.7 L-584.9 409.9 L-559.5 419.0 L-534.0 427.0 L-508.5 434.0 L-483.0 439.8 L-457.6 444.6 L-432.3 448.2 L-407.2 450.8 L-382.3 452.4 L-357.6 452.9 L-333.2 452.3 L-309.1 450.7 L-285.4 448.1 L-262.1 444.5 L-239.3 439.9 L-217.0 434.3 L-195.2 427.8 L-174.1 420.4 L-153.5 412.1 L-133.6 402.9 L-114.4 392.9 L-96.0 382.1 L-78.4 370.6 L-61.5 358.3 L-45.6 345.3 L-30.5 331.6 L-16.3 317.3 L-3.2 302.5 L9.1 287.1 L20.2 271.2 L30.4 254.9 L39.5 238.3 L47.5 221.2 L54.4 203.9 L60.3 186.2 L65.2 168.3 L69.3 150.0 L75.0 129.9Z M0.0 150.0 L-14.0 164.7 L-25.7 178.7 L-37.6 192.1 L-50.2 204.9 L-63.4 217.2 L-77.2 228.8 L-91.7 239.8 L-106.9 250.1 L-122.6 259.8 L-139.0 268.7 L-155.9 276.9 L-173.3 284.4 L-191.2 291.1 L-209.5 297.0 L-228.3 302.2 L-247.4 306.6 L-266.9 310.2 L-286.8 313.0 L-306.9 315.0 L-327.3 316.1 L-347.8 316.4 L-368.6 315.9 L-389.6 314.6 L-410.6 312.5 L-431.8 309.5 L-453.0 305.6 L-474.3 301.0 L-495.6 295.5 L-516.9 289.2 L-538.1 282.0 L-559.2 274.1 L-580.2 265.3 L-601.1 255.7 L-621.9 245.3 L-642.4 234.1 L-662.8 222.1 L-682.9 209.3 L-702.7 195.8 L-722.3 181.5 L-741.5 166.4 L-732.9 -201.2 L-724.0 -174.7 L-714.1 -148.9 L-703.4 -123.8 L-691.9 -99.4 L-679.6 -75.7 L-666.4 -52.7 L-652.5 -30.6 L-637.9 -9.2 L-622.6 11.2 L-606.7 30.9 L-590.2 49.6 L-573.1 67.4 L-555.4 84.2 L-537.3 100.1 L-518.6 115.0 L-499.6 128.9 L-480.3 141.8 L-460.5 153.6 L-440.6 164.4 L-420.3 174.2 L-399.9 182.8 L-379.4 190.4 L-358.8 196.9 L-338.1 202.3 L-317.4 206.6 L-296.8 209.8 L-276.4 211.9 L-256.0 212.9 L-235.9 212.8 L-216.1 211.7 L-196.6 209.4 L-177.5 206.1 L-158.8 201.8 L-140.6 196.4 L-122.8 190.0 L-105.7 182.6 L-89.1 174.3 L-72.9 165.1 L-57.0 155.1 L-38.8 144.9Z M-106.1 106.1 L-126.3 106.5 L-144.5 108.2 L-162.4 109.2 L-180.4 109.4 L-198.4 108.8 L-216.4 107.2 L-234.4 104.7 L-252.4 101.3 L-270.4 97.0 L-288.3 91.7 L-306.0 85.6 L-323.6 78.6 L-341.0 70.7 L-358.2 61.9 L-375.1 52.3 L-391.8 41.8 L-408.1 30.6 L-424.1 18.5 L-439.7 5.7 L-454.9 -7.9 L-469.7 -22.2 L-484.1 -37.2 L-497.9 -53.0 L-511.3 -69.4 L-524.2 -86.5 L-536.5 -104.2 L-548.2 -122.6 L-559.4 -141.5 L-569.9 -161.0 L-579.9 -181.0 L-589.2 -201.6 L-597.9 -222.7 L-605.9 -244.3 L-613.2 -266.3 L-619.8 -288.7 L-625.7 -311.6 L-630.9 -334.8 L-635.4 -358.4 L-639.1 -382.4 L-642.0 -406.7 L-376.0 -660.5 L-388.4 -635.5 L-399.7 -610.3 L-409.9 -584.9 L-419.0 -559.5 L-427.0 -534.0 L-434.0 -508.5 L-439.8 -483.0 L-444.6 -457.6 L-448.2 -432.3 L-450.8 -407.2 L-452.4 -382.3 L-452.9 -357.6 L-452.3 -333.2 L-450.7 -309.1 L-448.1 -285.4 L-444.5 -262.1 L-439.9 -239.3 L-434.3 -217.0 L-427.8 -195.2 L-420.4 -174.1 L-412.1 -153.5 L-402.9 -133.6 L-392.9 -114.4 L-382.1 -96.0 L-370.6 -78.4 L-358.3 -61.5 L-345.3 -45.6 L-331.6 -30.5 L-317.3 -16.3 L-302.5 -3.2 L-287.1 9.1 L-271.2 20.2 L-254.9 30.4 L-238.3 39.5 L-221.2 47.5 L-203.9 54.4 L-186.2 60.3 L-168.3 65.2 L-150.0 69.3 L-129.9 75.0Z M-150.0 0.0 L-164.7 -14.0 L-178.7 -25.7 L-192.1 -37.6 L-204.9 -50.2 L-217.2 -63.4 L-228.8 -77.2 L-239.8 -91.7 L-250.1 -106.9 L-259.8 -122.6 L-268.7 -139.0 L-276.9 -155.9 L-284.4 -173.3 L-291.1 -191.2 L-297.0 -209.5 L-302.2 -228.3 L-306.6 -247.4 L-310.2 -266.9 L-313.0 -286.8 L-315.0 -306.9 L-316.1 -327.3 L-316.4 -347.8 L-315.9 -368.6 L-314.6 -389.6 L-312.5 -410.6 L-309.5 -431.8 L-305.6 -453.0 L-301.0 -474.3 L-295.5 -495.6 L-289.2 -516.9 L-282.0 -538.1 L-274.1 -559.2 L-265.3 -580.2 L-255.7 -601.1 L-245.3 -621.9 L-234.1 -642.4 L-222.1 -662.8 L-209.3 -682.9 L-195.8 -702.7 L-181.5 -722.3 L-166.4 -741.5 L201.2 -732.9 L174.7 -724.0 L148.9 -714.1 L123.8 -703.4 L99.4 -691.9 L75.7 -679.6 L52.7 -666.4 L30.6 -652.5 L9.2 -637.9 L-11.2 -622.6 L-30.9 -606.7 L-49.6 -590.2 L-67.4 -573.1 L-84.2 -555.4 L-100.1 -537.3 L-115.0 -518.6 L-128.9 -499.6 L-141.8 -480.3 L-153.6 -460.5 L-164.4 -440.6 L-174.2 -420.3 L-182.8 -399.9 L-190.4 -379.4 L-196.9 -358.8 L-202.3 -338.1 L-206.6 -317.4 L-209.8 -296.8 L-211.9 -276.4 L-212.9 -256.0 L-212.8 -235.9 L-211.7 -216.1 L-209.4 -196.6 L-206.1 -177.5 L-201.8 -158.8 L-196.4 -140.6 L-190.0 -122.8 L-182.6 -105.7 L-174.3 -89.1 L-165.1 -72.9 L-155.1 -57.0 L-144.9 -38.8Z M-106.1 -106.1 L-106.5 -126.3 L-108.2 -144.5 L-109.2 -162.4 L-109.4 -180.4 L-108.8 -198.4 L-107.2 -216.4 L-104.7 -234.4 L-101.3 -252.4 L-97.0 -270.4 L-91.7 -288.3 L-85.6 -306.0 L-78.6 -323.6 L-70.7 -341.0 L-61.9 -358.2 L-52.3 -375.1 L-41.8 -391.8 L-30.6 -408.1 L-18.5 -424.1 L-5.7 -439.7 L7.9 -454.9 L22.2 -469.7 L37.2 -484.1 L53.0 -497.9 L69.4 -511.3 L86.5 -524.2 L104.2 -536.5 L122.6 -548.2 L141.5 -559.4 L161.0 -569.9 L181.0 -579.9 L201.6 -589.2 L222.7 -597.9 L244.3 -605.9 L266.3 -613.2 L288.7 -619.8 L311.6 -625.7 L334.8 -630.9 L358.4 -635.4 L382.4 -639.1 L406.7 -642.0 L660.5 -376.0 L635.5 -388.4 L610.3 -399.7 L584.9 -409.9 L559.5 -419.0 L534.0 -427.0 L508.5 -434.0 L483.0 -439.8 L457.6 -444.6 L432.3 -448.2 L407.2 -450.8 L382.3 -452.4 L357.6 -452.9 L333.2 -452.3 L309.1 -450.7 L285.4 -448.1 L262.1 -444.5 L239.3 -439.9 L217.0 -434.3 L195.2 -427.8 L174.1 -420.4 L153.5 -412.1 L133.6 -402.9 L114.4 -392.9 L96.0 -382.1 L78.4 -370.6 L61.5 -358.3 L45.6 -345.3 L30.5 -331.6 L16.3 -317.3 L3.2 -302.5 L-9.1 -287.1 L-20.2 -271.2 L-30.4 -254.9 L-39.5 -238.3 L-47.5 -221.2 L-54.4 -203.9 L-60.3 -186.2 L-65.2 -168.3 L-69.3 -150.0 L-75.0 -129.9Z M-0.0 -150.0 L14.0 -164.7 L25.7 -178.7 L37.6 -192.1 L50.2 -204.9 L63.4 -217.2 L77.2 -228.8 L91.7 -239.8 L106.9 -250.1 L122.6 -259.8 L139.0 -268.7 L155.9 -276.9 L173.3 -284.4 L191.2 -291.1 L209.5 -297.0 L228.3 -302.2 L247.4 -306.6 L266.9 -310.2 L286.8 -313.0 L306.9 -315.0 L327.3 -316.1 L347.8 -316.4 L368.6 -315.9 L389.6 -314.6 L410.6 -312.5 L431.8 -309.5 L453.0 -305.6 L474.3 -301.0 L495.6 -295.5 L516.9 -289.2 L538.1 -282.0 L559.2 -274.1 L580.2 -265.3 L601.1 -255.7 L621.9 -245.3 L642.4 -234.1 L662.8 -222.1 L682.9 -209.3 L702.7 -195.8 L722.3 -181.5 L741.5 -166.4 L732.9 201.2 L724.0 174.7 L714.1 148.9 L703.4 123.8 L691.9 99.4 L679.6 75.7 L666.4 52.7 L652.5 30.6 L637.9 9.2 L622.6 -11.2 L606.7 -30.9 L590.2 -49.6 L573.1 -67.4 L555.4 -84.2 L537.3 -100.1 L518.6 -115.0 L499.6 -128.9 L480.3 -141.8 L460.5 -153.6 L440.6 -164.4 L420.3 -174.2 L399.9 -182.8 L379.4 -190.4 L358.8 -196.9 L338.1 -202.3 L317.4 -206.6 L296.8 -209.8 L276.4 -211.9 L256.0 -212.9 L235.9 -212.8 L216.1 -211.7 L196.6 -209.4 L177.5 -206.1 L158.8 -201.8 L140.6 -196.4 L122.8 -190.0 L105.7 -182.6 L89.1 -174.3 L72.9 -165.1 L57.0 -155.1 L38.8 -144.9Z M106.1 -106.1 L126.3 -106.5 L144.5 -108.2 L162.4 -109.2 L180.4 -109.4 L198.4 -108.8 L216.4 -107.2 L234.4 -104.7 L252.4 -101.3 L270.4 -97.0 L288.3 -91.7 L306.0 -85.6 L323.6 -78.6 L341.0 -70.7 L358.2 -61.9 L375.1 -52.3 L391.8 -41.8 L408.1 -30.6 L424.1 -18.5 L439.7 -5.7 L454.9 7.9 L469.7 22.2 L484.1 37.2 L497.9 53.0 L511.3 69.4 L524.2 86.5 L536.5 104.2 L548.2 122.6 L559.4 141.5 L569.9 161.0 L579.9 181.0 L589.2 201.6 L597.9 222.7 L605.9 244.3 L613.2 266.3 L619.8 288.7 L625.7 311.6 L630.9 334.8 L635.4 358.4 L639.1 382.4 L642.0 406.7 L376.0 660.5 L388.4 635.5 L399.7 610.3 L409.9 584.9 L419.0 559.5 L427.0 534.0 L434.0 508.5 L439.8 483.0 L444.6 457.6 L448.2 432.3 L450.8 407.2 L452.4 382.3 L452.9 357.6 L452.3 333.2 L450.7 309.1 L448.1 285.4 L444.5 262.1 L439.9 239.3 L434.3 217.0 L427.8 195.2 L420.4 174.1 L412.1 153.5 L402.9 133.6 L392.9 114.4 L382.1 96.0 L370.6 78.4 L358.3 61.5 L345.3 45.6 L331.6 30.5 L317.3 16.3 L302.5 3.2 L287.1 -9.1 L271.2 -20.2 L254.9 -30.4 L238.3 -39.5 L221.2 -47.5 L203.9 -54.4 L186.2 -60.3 L168.3 -65.2 L150.0 -69.3 L129.9 -75.0Z"/></symbol>
+  </svg>
+
   <canvas id="sparkles" class="sparkles" aria-hidden="true"></canvas>
-  <div class="grain" aria-hidden="true"></div>
 
   <!-- ============================ WELCOME ============================ -->
   <header id="welcome" class="hero" data-view="welcome">
-    <div class="hero__marquee" aria-hidden="true">
-      <span>BioMar Christmas Dinner</span><i>♠</i><span>Casino Night</span><i>♦</i><span>License to Celebrate</span><i>♣</i><span>BioMar Christmas Dinner</span><i>♥</i><span>Casino Night</span><i>♠</i><span>License to Celebrate</span><i>♦</i>
+    <p class="hero__kicker">BioMar Christmas Dinner</p>
+    <p class="hero__brand" aria-label="The 007 Awards"><span class="w1">The</span> <span class="w007">007</span><br><span class="w2">Awards</span></p>
+
+    <div class="stage">
+      <svg class="swirl swirl--hero" aria-hidden="true"><use href="#swirl"/></svg>
+      <div class="iris">
+        <h1 class="iris__title"><span>Your</span> <span>mission,</span></h1>
+        <p class="iris__sub">Should you choose<br>to accept it…</p>
+        <div class="rule" aria-hidden="true"><span>♠</span></div>
+        <p class="iris__lede">Three awards. Three nominations. You decide who takes the spotlight tonight.</p>
+      </div>
     </div>
 
-    <div class="barrel" aria-hidden="true">
-      <svg class="barrel__rings" viewBox="0 0 400 400">
-        <defs>
-          <radialGradient id="bg-barrel" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#2b0a12"/>
-            <stop offset="62%" stop-color="#120608"/>
-            <stop offset="100%" stop-color="#050304"/>
-          </radialGradient>
-          <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#f6e39b"/>
-            <stop offset=".45" stop-color="#c9a13b"/>
-            <stop offset="1" stop-color="#7a5a17"/>
-          </linearGradient>
-        </defs>
-        <circle cx="200" cy="200" r="198" fill="url(#bg-barrel)"/>
-        <g class="barrel__rifling" fill="none" stroke="url(#g-gold)" stroke-width="1" opacity=".32">
-          <path d="M200 6 C 300 40, 360 120, 330 200"/>
-          <path d="M394 200 C 360 300, 280 360, 200 330"/>
-          <path d="M200 394 C 100 360, 40 280, 70 200"/>
-          <path d="M6 200 C 40 100, 120 40, 200 70"/>
-          <path d="M337 63 C 380 160, 340 260, 290 290"/>
-          <path d="M337 337 C 240 380, 140 340, 110 290"/>
-          <path d="M63 337 C 20 240, 60 140, 110 110"/>
-          <path d="M63 63 C 160 20, 260 60, 290 110"/>
-        </g>
-        <g fill="none" stroke="url(#g-gold)">
-          <circle cx="200" cy="200" r="196" stroke-width="2.5"/>
-          <circle cx="200" cy="200" r="176" stroke-width=".8" opacity=".5"/>
-          <circle cx="200" cy="200" r="150" stroke-width=".6" opacity=".35"/>
-          <circle cx="200" cy="200" r="122" stroke-width="1.4" opacity=".7"/>
-        </g>
-      </svg>
-      <div class="barrel__spot"></div>
-    </div>
-
-    <div class="hero__content">
-      <p class="eyebrow"><span class="eyebrow__dot"></span>Classified · Eyes only</p>
-      <h1 class="hero__title">
-        <span class="line line--1">Your mission,</span>
-        <span class="line line--2">should you choose</span>
-        <span class="line line--3">to accept it<span class="ellipsis">…</span></span>
-      </h1>
-      <p class="hero__lede">Three awards. Three nominations. You&nbsp;decide who takes the spotlight tonight.</p>
-      <button type="button" class="btn btn--gold" id="accept">
-        <span class="btn__chip" aria-hidden="true"></span>
-        <span class="btn__label">Accept the mission</span>
-      </button>
-      <ul class="suits" aria-hidden="true"><li>♠</li><li class="red">♥</li><li>♣</li><li class="red">♦</li></ul>
+    <div class="hero__cta">
+      <button type="button" class="btn btn--gold" id="accept">Accept the mission</button>
+      <p class="eyes"><span>For your eyes only</span></p>
     </div>
   </header>
 
   <main id="main">
     <!-- ============================ NOMINATIONS ============================ -->
     <section id="awards" class="awards" data-view="form" aria-labelledby="awards-title" tabindex="-1">
+      <svg class="swirl swirl--corner" aria-hidden="true"><use href="#swirl"/></svg>
+
       <div class="awards__head">
-        <p class="kicker">BioMar presents</p>
-        <h2 id="awards-title" class="awards__title"><span>The</span> <em>007</em> <span>Awards</span></h2>
-        <div class="rule" aria-hidden="true"><span>♠</span></div>
+        <p class="eyes eyes--gold"><span>007 / Classified</span></p>
+        <h2 id="awards-title" class="awards__title"><em>The 007</em><br>Awards</h2>
         <p class="awards__sub">Every agent deserves a moment in the spotlight. Nominate your favourites for tonight's awards.</p>
+        <p class="awards__hint">Skip any category you like — just nominate at least one agent.</p>
       </div>
 
       <form id="ballot" class="ballot" novalidate autocomplete="off">
         <!-- 01 — Sparkle -->
         <article class="card card--sparkle">
-          <div class="card__glints" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <svg class="card__art card__art--diamond" viewBox="0 0 120 100" aria-hidden="true">
-            <defs>
-              <linearGradient id="dia-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffbe9"/><stop offset="1" stop-color="#d9b75a"/></linearGradient>
-              <linearGradient id="dia-b" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4dc8c"/><stop offset="1" stop-color="#8a6a1e"/></linearGradient>
-            </defs>
-            <polygon points="20,30 40,8 80,8 100,30 60,94" fill="url(#dia-b)" opacity=".9"/>
-            <polygon points="20,30 40,8 52,30" fill="url(#dia-a)"/>
-            <polygon points="52,30 60,8 68,30" fill="#fff7d6"/>
-            <polygon points="68,30 80,8 100,30" fill="url(#dia-a)" opacity=".8"/>
-            <polygon points="20,30 52,30 60,94" fill="#e9cd77" opacity=".85"/>
-            <polygon points="52,30 68,30 60,94" fill="#fff2c2"/>
-            <polygon points="68,30 100,30 60,94" fill="#b28a2c" opacity=".9"/>
-            <path d="M20 30 H100" stroke="#fff6d2" stroke-width=".8" opacity=".7"/>
+          <svg class="card__art art-diamond" viewBox="0 0 120 92" aria-hidden="true">
+            <path d="M24 4 H96 L118 30 L60 90 L2 30 Z" fill="currentColor"/>
+            <g fill="none" stroke="var(--card-bg)" stroke-width="5" stroke-linejoin="round">
+              <path d="M2 30 H118"/>
+              <path d="M24 4 L40 30 L60 4 L80 30 L96 4"/>
+              <path d="M40 30 L60 90 L80 30"/>
+            </g>
           </svg>
-          <header class="card__head">
+          <div class="card__body">
             <span class="card__num">01</span>
-            <h3 class="card__title" id="t-sparkle">Best License-to-Sparkle Outfit</h3>
-          </header>
-          <p class="card__q" id="q-sparkle">Who understood the assignment and delivered the ultimate Bond-worthy look?</p>
+            <h3 class="card__title">Best License-to-Sparkle Outfit</h3>
+            <p class="card__q" id="q-sparkle">Who understood the assignment and delivered the ultimate Bond-worthy look?</p>
+          </div>
           <label class="field">
             <span class="sr-only">Nominee for Best License-to-Sparkle Outfit</span>
-            <input class="field__input" name="sparkle_outfit" type="text" inputmode="text" maxlength="60"
+            <input class="field__input" name="sparkle_outfit" type="text" maxlength="60"
                    placeholder="Enter your nominee's name" autocapitalize="words" autocorrect="off" spellcheck="false"
                    enterkeyhint="next" aria-describedby="q-sparkle">
           </label>
-          <p class="card__skip">Optional — leave blank to skip</p>
+          <i class="glint g1" aria-hidden="true"></i><i class="glint g2" aria-hidden="true"></i><i class="glint g3" aria-hidden="true"></i>
         </article>
 
         <!-- 02 — High Roller -->
         <article class="card card--roller">
-          <span class="pip pip--tl" aria-hidden="true">A<br>♦</span>
-          <span class="pip pip--br" aria-hidden="true">A<br>♦</span>
-          <svg class="card__art card__art--chips" viewBox="0 0 130 100" aria-hidden="true">
-            <g transform="translate(22 66)"><ellipse rx="26" ry="9" fill="#3d0a14"/><rect x="-26" y="-14" width="52" height="14" fill="#6e1323"/><ellipse cy="-14" rx="26" ry="9" fill="#8d1a2e"/><ellipse cy="-14" rx="16" ry="5.5" fill="none" stroke="#f1e3c0" stroke-dasharray="4 3"/></g>
-            <g transform="translate(22 46)"><rect x="-26" y="-14" width="52" height="14" fill="#141012"/><ellipse cy="-14" rx="26" ry="9" fill="#2a2326"/><ellipse cy="-14" rx="16" ry="5.5" fill="none" stroke="#d4af37" stroke-dasharray="4 3"/></g>
-            <g transform="translate(78 78)"><ellipse rx="26" ry="9" fill="#6b5013"/><rect x="-26" y="-16" width="52" height="16" fill="#a37f22"/><ellipse cy="-16" rx="26" ry="9" fill="#e4c460"/><ellipse cy="-16" rx="16" ry="5.5" fill="none" stroke="#5a0f1c" stroke-dasharray="4 3"/><text y="-12.5" text-anchor="middle" font-size="8" font-family="Georgia,serif" font-weight="700" fill="#5a0f1c">007</text></g>
-            <g transform="translate(100 34) rotate(18)"><rect x="-13" y="-13" width="26" height="26" rx="5" fill="#f6efe0" stroke="#c9a13b"/><circle cx="-6" cy="-6" r="2.6" fill="#5a0f1c"/><circle cx="6" cy="6" r="2.6" fill="#5a0f1c"/><circle r="2.6" fill="#5a0f1c"/></g>
+          <span class="pip pip--tl" aria-hidden="true">♠</span>
+          <span class="pip pip--br" aria-hidden="true">♠</span>
+          <svg class="card__art art-spade" viewBox="0 0 100 104" aria-hidden="true">
+            <path fill="currentColor" d="M50 2 C38 22 4 40 4 64 C4 80 16 90 30 90 C38 90 44 86 47 80 C46 90 41 98 32 103 L68 103 C59 98 54 90 53 80 C56 86 62 90 70 90 C84 90 96 80 96 64 C96 40 62 22 50 2 Z"/>
           </svg>
-          <header class="card__head">
+          <div class="card__body">
             <span class="card__num">02</span>
-            <h3 class="card__title" id="t-roller">Casino High Roller of the Night</h3>
-          </header>
-          <p class="card__q" id="q-roller">Who owned the casino floor tonight?</p>
+            <h3 class="card__title">Casino High Roller of the Night</h3>
+            <p class="card__q" id="q-roller">Who owned the casino floor tonight?</p>
+          </div>
           <label class="field">
             <span class="sr-only">Nominee for Casino High Roller of the Night</span>
-            <input class="field__input" name="high_roller" type="text" inputmode="text" maxlength="60"
+            <input class="field__input" name="high_roller" type="text" maxlength="60"
                    placeholder="Enter your nominee's name" autocapitalize="words" autocorrect="off" spellcheck="false"
                    enterkeyhint="next" aria-describedby="q-roller">
           </label>
-          <p class="card__skip">Optional — leave blank to skip</p>
         </article>
 
         <!-- 03 — Bond Prop -->
         <article class="card card--dossier">
-          <span class="clip" aria-hidden="true"></span>
-          <span class="stamp" aria-hidden="true">Top Secret<small>Q Branch</small></span>
-          <svg class="card__art card__art--gadget" viewBox="0 0 120 100" aria-hidden="true">
-            <g fill="none" stroke="#3b2a12" stroke-width="2.2" stroke-linecap="round">
-              <rect x="40" y="6" width="22" height="14" rx="3"/>
-              <rect x="40" y="80" width="22" height="14" rx="3"/>
-              <circle cx="51" cy="50" r="30"/>
-              <circle cx="51" cy="50" r="23" stroke-width="1" stroke-dasharray="2 4.2"/>
-              <path d="M51 50 L51 32 M51 50 L64 57"/>
-              <path d="M81 46 h6 v8 h-6"/>
-              <path d="M87 50 h24" stroke="#8d1a2e" stroke-dasharray="3 3"/>
-              <circle cx="113" cy="50" r="3" fill="#8d1a2e" stroke="none"/>
+          <span class="stamp" aria-hidden="true">Top Secret</span>
+          <svg class="card__art art-watch" viewBox="0 0 100 110" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round">
+              <path d="M42 6 H58 M50 6 V18"/>
+              <path d="M80 22 L88 14 M84 18 L90 24"/>
+              <circle cx="50" cy="64" r="40"/>
+              <path d="M50 64 L67 46"/>
             </g>
+            <g stroke="currentColor" stroke-width="3.2" stroke-linecap="round">
+              <path d="M50 30 V36 M50 92 V98 M16 64 H22 M78 64 H84 M26 40 L30 44 M74 40 L70 44 M26 88 L30 84 M74 88 L70 84"/>
+            </g>
+            <circle cx="50" cy="64" r="5" fill="currentColor"/>
           </svg>
-          <header class="card__head">
+          <div class="card__body">
             <span class="card__num">03</span>
-            <h3 class="card__title" id="t-prop">Most Convincing Bond Prop</h3>
-          </header>
-          <p class="card__q" id="q-prop">Who brought the accessory that could have come straight out of Q's laboratory?</p>
+            <h3 class="card__title">Most Convincing Bond Prop</h3>
+            <p class="card__q" id="q-prop">Who brought the accessory that could have come straight out of Q's laboratory?</p>
+          </div>
           <label class="field">
             <span class="sr-only">Nominee for Most Convincing Bond Prop</span>
-            <input class="field__input" name="bond_prop" type="text" inputmode="text" maxlength="60"
+            <input class="field__input" name="bond_prop" type="text" maxlength="60"
                    placeholder="Enter your nominee's name" autocapitalize="words" autocorrect="off" spellcheck="false"
                    enterkeyhint="done" aria-describedby="q-prop">
           </label>
-          <p class="card__skip">Optional — leave blank to skip</p>
         </article>
 
         <!-- Honeypot: hidden from humans, irresistible to bots -->
@@ -179,39 +136,53 @@
 
         <div class="ballot__foot">
           <p class="msg" id="msg" role="alert" aria-live="assertive" hidden></p>
-          <button type="submit" class="btn btn--gold btn--big" id="submit">
-            <span class="btn__chip" aria-hidden="true"></span>
+          <button type="submit" class="btn btn--red" id="submit">
             <span class="btn__label">Submit classified nominations</span>
-            <span class="btn__loading" aria-hidden="true">
-              <span class="wheel"></span><span>Transmitting to HQ…</span>
-            </span>
+            <span class="btn__loading" aria-hidden="true"><span class="chip-spin"></span><span>Transmitting to HQ…</span></span>
           </button>
-          <p class="fineprint">Anonymous by design — we never ask who you are. Nominate the same agent in more than one category if you like.</p>
+          <p class="fineprint">Anonymous by design — we never ask who you are. You can nominate the same agent in more than one category.</p>
         </div>
       </form>
     </section>
 
     <!-- ============================ CONFIRMATION ============================ -->
     <section id="done" class="finale" data-view="done" hidden aria-labelledby="done-title" tabindex="-1">
-      <div class="finale__iris" aria-hidden="true"></div>
+      <div class="finale__art" aria-hidden="true">
+        <svg class="swirl swirl--finale"><use href="#swirl"/></svg>
+        <div class="finale__iris">
+          <svg class="agent" viewBox="0 0 200 200">
+            <path d="M22 200 C26 150 58 128 100 124 C142 128 174 150 178 200 Z"/>
+            <path d="M86 96 H114 V130 H86 Z"/>
+            <ellipse cx="100" cy="70" rx="27" ry="33"/>
+            <path d="M73 62 C72 40 86 32 101 32 C118 32 129 42 127 62 C122 50 112 46 100 47 C88 47 78 52 73 62 Z"/>
+            <path d="M85 128 L100 176 L115 128 Z" fill="var(--cream)"/>
+            <path d="M88 133 L100 139 L112 133 V147 L100 141 L88 147 Z"/>
+            <path d="M126 160 L146 156 L146 162 L127 166 Z" fill="var(--cream)"/>
+          </svg>
+        </div>
+      </div>
       <div class="finale__inner">
-        <p class="eyebrow"><span class="eyebrow__dot"></span>Transmission received</p>
-        <h2 id="done-title" class="finale__title">Mission complete,<br><em>agent.</em></h2>
+        <h2 id="done-title" class="finale__title">Mission<br>complete,<br>agent.</h2>
         <p class="finale__lede">Your nominations have been received.</p>
+        <hr class="finale__rule">
         <p class="finale__note">Your identity remains classified. Enjoy the rest of the night.</p>
-        <p class="finale__mark" aria-label="007"><span>0</span><span>0</span><span>7</span></p>
+        <p class="finale__mark">007</p>
         <button type="button" class="linkbtn" id="another">Sharing this phone with another guest?</button>
       </div>
     </section>
 
     <!-- ============================ CLOSED ============================ -->
     <section id="closed" class="finale finale--closed" data-view="closed" hidden aria-labelledby="closed-title" tabindex="-1">
+      <div class="finale__art" aria-hidden="true">
+        <svg class="swirl swirl--finale"><use href="#swirl"/></svg>
+        <div class="finale__iris"><span class="finale__spade">♠</span></div>
+      </div>
       <div class="finale__inner">
-        <p class="eyebrow"><span class="eyebrow__dot"></span>Channel closed</p>
-        <h2 id="closed-title" class="finale__title">The tables<br><em>are closed.</em></h2>
+        <h2 id="closed-title" class="finale__title">The tables<br>are closed.</h2>
         <p class="finale__lede">Nominations are no longer being accepted.</p>
+        <hr class="finale__rule">
         <p class="finale__note">Stay tuned — the winners will be revealed shortly. Enjoy the rest of the night.</p>
-        <p class="finale__mark" aria-label="007"><span>0</span><span>0</span><span>7</span></p>
+        <p class="finale__mark">007</p>
       </div>
     </section>
   </main>
