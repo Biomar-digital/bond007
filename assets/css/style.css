@@ -354,7 +354,7 @@ main, .hero { position: relative; z-index: 1; }
   display: grid; place-items: center;
   animation: iris-in 1s .3s var(--ease) both;
 }
-.agent { height: 84%; width: auto; display: block; margin-top: 6%; }
+.agent { width: 100%; height: 100%; display: block; object-fit: contain; }
 .finale__spade { align-self: center; font-size: min(26vw, 130px); line-height: 1; color: var(--burgundy); }
 .finale__inner { position: relative; z-index: 2; padding: 0 var(--gutter); max-width: 560px; margin: -24vw auto 0; }
 @media (min-width: 560px) { .finale__inner { margin-top: -120px; } }
