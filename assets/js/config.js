@@ -7,6 +7,6 @@
  * NEVER put the service_role / secret key or any admin password here.
  */
 window.BOND_CONFIG = {
-  supabaseUrl: "https://YOUR-PROJECT-REF.supabase.co",
-  supabaseKey: "YOUR-PUBLISHABLE-OR-ANON-KEY"
+  supabaseUrl: "https://pnplbiwmhkttcybaroti.supabase.co",
+  supabaseKey: "sb_publishable_p_QWlsdQXb4kaws2k54Nzw_vRfgclSY"
 };
