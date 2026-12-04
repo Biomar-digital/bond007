@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0708">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="The 007 Awards — BioMar's James Bond casino night. Three awards. Three nominations.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://*.supabase.co; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>The 007 Awards</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500;1,6..96,700&family=Courier+Prime:wght@400;700&family=Jost:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <canvas id="sparkles" class="sparkles" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============================ WELCOME ============================ -->
+  <header id="welcome" class="hero" data-view="welcome">
+    <div class="hero__marquee" aria-hidden="true">
+      <span>BioMar Christmas Dinner</span><i>♠</i><span>Casino Night</span><i>♦</i><span>License to Celebrate</span><i>♣</i><span>BioMar Christmas Dinner</span><i>♥</i><span>Casino Night</span><i>♠</i><span>License to Celebrate</span><i>♦</i>
+    </div>
+
+    <div class="barrel" aria-hidden="true">
+      <svg class="barrel__rings" viewBox="0 0 400 400">
+        <defs>
+          <radialGradient id="bg-barrel" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#2b0a12"/>
+            <stop offset="62%" stop-color="#120608"/>
+            <stop offset="100%" stop-color="#050304"/>
+          </radialGradient>
+          <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f6e39b"/>
+            <stop offset=".45" stop-color="#c9a13b"/>
+            <stop offset="1" stop-color="#7a5a17"/>
+          </linearGradient>
+        </defs>
+        <circle cx="200" cy="200" r="198" fill="url(#bg-barrel)"/>
+        <g class="barrel__rifling" fill="none" stroke="url(#g-gold)" stroke-width="1" opacity=".32">
+          <path d="M200 6 C 300 40, 360 120, 330 200"/>
+          <path d="M394 200 C 360 300, 280 360, 200 330"/>
+          <path d="M200 394 C 100 360, 40 280, 70 200"/>
+          <path d="M6 200 C 40 100, 120 40, 200 70"/>
+          <path d="M337 63 C 380 160, 340 260, 290 290"/>
+          <path d="M337 337 C 240 380, 140 340, 110 290"/>
+          <path d="M63 337 C 20 240, 60 140, 110 110"/>
+          <path d="M63 63 C 160 20, 260 60, 290 110"/>
+        </g>
+        <g fill="none" stroke="url(#g-gold)">
+          <circle cx="200" cy="200" r="196" stroke-width="2.5"/>
+          <circle cx="200" cy="200" r="176" stroke-width=".8" opacity=".5"/>
+          <circle cx="200" cy="200" r="150" stroke-width=".6" opacity=".35"/>
+          <circle cx="200" cy="200" r="122" stroke-width="1.4" opacity=".7"/>
+        </g>
+      </svg>
+      <div class="barrel__spot"></div>
+    </div>
+
+    <div class="hero__content">
+      <p class="eyebrow"><span class="eyebrow__dot"></span>Classified · Eyes only</p>
+      <h1 class="hero__title">
+        <span class="line line--1">Your mission,</span>
+        <span class="line line--2">should you choose</span>
+        <span class="line line--3">to accept it<span class="ellipsis">…</span></span>
+      </h1>
+      <p class="hero__lede">Three awards. Three nominations. You&nbsp;decide who takes the spotlight tonight.</p>
+      <button type="button" class="btn btn--gold" id="accept">
+        <span class="btn__chip" aria-hidden="true"></span>
+        <span class="btn__label">Accept the mission</span>
+      </button>
+      <ul class="suits" aria-hidden="true"><li>♠</li><li class="red">♥</li><li>♣</li><li class="red">♦</li></ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================ NOMINATIONS ============================ -->
+    <section id="awards" class="awards" data-view="form" aria-labelledby="awards-title" tabindex="-1">
+      <div class="awards__head">
+        <p class="kicker">BioMar presents</p>
+        <h2 id="awards-title" class="awards__title"><span>The</span> <em>007</em> <span>Awards</span></h2>
+        <div class="rule" aria-hidden="true"><span>♠</span></div>
+        <p class="awards__sub">Every agent deserves a moment in the spotlight. Nominate your favourites for tonight's awards.</p>
+      </div>
+
+      <form id="ballot" class="ballot" novalidate autocomplete="off">
+        <!-- 01 — Sparkle -->
+        <article class="card card--sparkle">
+          <div class="card__glints" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <svg class="card__art card__art--diamond" viewBox="0 0 120 100" aria-hidden="true">
+            <defs>
+              <linearGradient id="dia-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffbe9"/><stop offset="1" stop-color="#d9b75a"/></linearGradient>
+              <linearGradient id="dia-b" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4dc8c"/><stop offset="1" stop-color="#8a6a1e"/></linearGradient>
+            </defs>
+            <polygon points="20,30 40,8 80,8 100,30 60,94" fill="url(#dia-b)" opacity=".9"/>
+            <polygon points="20,30 40,8 52,30" fill="url(#dia-a)"/>
+            <polygon points="52,30 60,8 68,30" fill="#fff7d6"/>
+            <polygon points="68,30 80,8 100,30" fill="url(#dia-a)" opacity=".8"/>
+            <polygon points="20,30 52,30 60,94" fill="#e9cd77" opacity=".85"/>
+            <polygon points="52,30 68,30 60,94" fill="#fff2c2"/>
+            <polygon points="68,30 100,30 60,94" fill="#b28a2c" opacity=".9"/>
+            <path d="M20 30 H100" stroke="#fff6d2" stroke-width=".8" opacity=".7"/>
+          </svg>
+          <header class="card__head">
+            <span class="card__num">01</span>
+            <h3 class="card__title" id="t-sparkle">Best License-to-Sparkle Outfit</h3>
+          </header>
+          <p class="card__q" id="q-sparkle">Who understood the assignment and delivered the ultimate Bond-worthy look?</p>
+          <label class="field">
+            <span class="sr-only">Nominee for Best License-to-Sparkle Outfit</span>
+            <input class="field__input" name="sparkle_outfit" type="text" inputmode="text" maxlength="60"
+                   placeholder="Enter your nominee's name" autocapitalize="words" autocorrect="off" spellcheck="false"
+                   enterkeyhint="next" aria-describedby="q-sparkle">
+          </label>
+          <p class="card__skip">Optional — leave blank to skip</p>
+        </article>
+
+        <!-- 02 — High Roller -->
+        <article class="card card--roller">
+          <span class="pip pip--tl" aria-hidden="true">A<br>♦</span>
+          <span class="pip pip--br" aria-hidden="true">A<br>♦</span>
+          <svg class="card__art card__art--chips" viewBox="0 0 130 100" aria-hidden="true">
+            <g transform="translate(22 66)"><ellipse rx="26" ry="9" fill="#3d0a14"/><rect x="-26" y="-14" width="52" height="14" fill="#6e1323"/><ellipse cy="-14" rx="26" ry="9" fill="#8d1a2e"/><ellipse cy="-14" rx="16" ry="5.5" fill="none" stroke="#f1e3c0" stroke-dasharray="4 3"/></g>
+            <g transform="translate(22 46)"><rect x="-26" y="-14" width="52" height="14" fill="#141012"/><ellipse cy="-14" rx="26" ry="9" fill="#2a2326"/><ellipse cy="-14" rx="16" ry="5.5" fill="none" stroke="#d4af37" stroke-dasharray="4 3"/></g>
+            <g transform="translate(78 78)"><ellipse rx="26" ry="9" fill="#6b5013"/><rect x="-26" y="-16" width="52" height="16" fill="#a37f22"/><ellipse cy="-16" rx="26" ry="9" fill="#e4c460"/><ellipse cy="-16" rx="16" ry="5.5" fill="none" stroke="#5a0f1c" stroke-dasharray="4 3"/><text y="-12.5" text-anchor="middle" font-size="8" font-family="Georgia,serif" font-weight="700" fill="#5a0f1c">007</text></g>
+            <g transform="translate(100 34) rotate(18)"><rect x="-13" y="-13" width="26" height="26" rx="5" fill="#f6efe0" stroke="#c9a13b"/><circle cx="-6" cy="-6" r="2.6" fill="#5a0f1c"/><circle cx="6" cy="6" r="2.6" fill="#5a0f1c"/><circle r="2.6" fill="#5a0f1c"/></g>
+          </svg>
+          <header class="card__head">
+            <span class="card__num">02</span>
+            <h3 class="card__title" id="t-roller">Casino High Roller of the Night</h3>
+          </header>
+          <p class="card__q" id="q-roller">Who owned the casino floor tonight?</p>
+          <label class="field">
+            <span class="sr-only">Nominee for Casino High Roller of the Night</span>
+            <input class="field__input" name="high_roller" type="text" inputmode="text" maxlength="60"
+                   placeholder="Enter your nominee's name" autocapitalize="words" autocorrect="off" spellcheck="false"
+                   enterkeyhint="next" aria-describedby="q-roller">
+          </label>
+          <p class="card__skip">Optional — leave blank to skip</p>
+        </article>
+
+        <!-- 03 — Bond Prop -->
+        <article class="card card--dossier">
+          <span class="clip" aria-hidden="true"></span>
+          <span class="stamp" aria-hidden="true">Top Secret<small>Q Branch</small></span>
+          <svg class="card__art card__art--gadget" viewBox="0 0 120 100" aria-hidden="true">
+            <g fill="none" stroke="#3b2a12" stroke-width="2.2" stroke-linecap="round">
+              <rect x="40" y="6" width="22" height="14" rx="3"/>
+              <rect x="40" y="80" width="22" height="14" rx="3"/>
+              <circle cx="51" cy="50" r="30"/>
+              <circle cx="51" cy="50" r="23" stroke-width="1" stroke-dasharray="2 4.2"/>
+              <path d="M51 50 L51 32 M51 50 L64 57"/>
+              <path d="M81 46 h6 v8 h-6"/>
+              <path d="M87 50 h24" stroke="#8d1a2e" stroke-dasharray="3 3"/>
+              <circle cx="113" cy="50" r="3" fill="#8d1a2e" stroke="none"/>
+            </g>
+          </svg>
+          <header class="card__head">
+            <span class="card__num">03</span>
+            <h3 class="card__title" id="t-prop">Most Convincing Bond Prop</h3>
+          </header>
+          <p class="card__q" id="q-prop">Who brought the accessory that could have come straight out of Q's laboratory?</p>
+          <label class="field">
+            <span class="sr-only">Nominee for Most Convincing Bond Prop</span>
+            <input class="field__input" name="bond_prop" type="text" inputmode="text" maxlength="60"
+                   placeholder="Enter your nominee's name" autocapitalize="words" autocorrect="off" spellcheck="false"
+                   enterkeyhint="done" aria-describedby="q-prop">
+          </label>
+          <p class="card__skip">Optional — leave blank to skip</p>
+        </article>
+
+        <!-- Honeypot: hidden from humans, irresistible to bots -->
+        <div class="hp" aria-hidden="true">
+          <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        </div>
+
+        <div class="ballot__foot">
+          <p class="msg" id="msg" role="alert" aria-live="assertive" hidden></p>
+          <button type="submit" class="btn btn--gold btn--big" id="submit">
+            <span class="btn__chip" aria-hidden="true"></span>
+            <span class="btn__label">Submit classified nominations</span>
+            <span class="btn__loading" aria-hidden="true">
+              <span class="wheel"></span><span>Transmitting to HQ…</span>
+            </span>
+          </button>
+          <p class="fineprint">Anonymous by design — we never ask who you are. Nominate the same agent in more than one category if you like.</p>
+        </div>
+      </form>
+    </section>
+
+    <!-- ============================ CONFIRMATION ============================ -->
+    <section id="done" class="finale" data-view="done" hidden aria-labelledby="done-title" tabindex="-1">
+      <div class="finale__iris" aria-hidden="true"></div>
+      <div class="finale__inner">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Transmission received</p>
+        <h2 id="done-title" class="finale__title">Mission complete,<br><em>agent.</em></h2>
+        <p class="finale__lede">Your nominations have been received.</p>
+        <p class="finale__note">Your identity remains classified. Enjoy the rest of the night.</p>
+        <p class="finale__mark" aria-label="007"><span>0</span><span>0</span><span>7</span></p>
+        <button type="button" class="linkbtn" id="another">Sharing this phone with another guest?</button>
+      </div>
+    </section>
+
+    <!-- ============================ CLOSED ============================ -->
+    <section id="closed" class="finale finale--closed" data-view="closed" hidden aria-labelledby="closed-title" tabindex="-1">
+      <div class="finale__inner">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Channel closed</p>
+        <h2 id="closed-title" class="finale__title">The tables<br><em>are closed.</em></h2>
+        <p class="finale__lede">Nominations are no longer being accepted.</p>
+        <p class="finale__note">Stay tuned — the winners will be revealed shortly. Enjoy the rest of the night.</p>
+        <p class="finale__mark" aria-label="007"><span>0</span><span>0</span><span>7</span></p>
+      </div>
+    </section>
+  </main>
+
+  <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
